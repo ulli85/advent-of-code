@@ -1,6 +1,5 @@
 program = open('input/2.txt').read()
 colors = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
-modulo = len(colors)
 step_count = 0
 
 def steps(nxt_color:str):

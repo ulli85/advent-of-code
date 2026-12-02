@@ -3,7 +3,7 @@ from collections import Counter
 def steps(nxt_color:str):
     if colors[nxt_color] <= colors[actual_color]:
         return len(colors) - (colors[actual_color] - colors[nxt_color])
-    return abs(colors[nxt_color] - colors[actual_color])
+    return colors[nxt_color] - colors[actual_color]
 
 def furthest_color():
     if counter[actual_color] > 0:

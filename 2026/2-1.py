@@ -6,7 +6,7 @@ step_count = 0
 def steps(nxt_color:str):
     if colors[nxt_color] <= colors[actual_color]:
         return len(colors) - (colors[actual_color] - colors[nxt_color])
-    return abs(colors[nxt_color] - colors[actual_color])
+    return colors[nxt_color] - colors[actual_color]
 
 actual_color = 'r'
 for next_color in program:
